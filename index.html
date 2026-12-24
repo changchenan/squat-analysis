@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Nothing may leave this computer; MediaPipe would otherwise send usage statistics. -->
+    <meta http-equiv="Content-Security-Policy" content="connect-src 'self' blob: data:" />
+    <link rel="icon" href="data:," />
+    <title>深蹲動作分析</title>
+    <script type="module" crossorigin src="./assets/index-BJko_rSx.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BzrB1_6n.css">
+  </head>
+  <body>
+    <header>
+      <h1>深蹲動作分析</h1>
+      <p>先做 3 下標準深蹲當作你的基準，之後每一下都和你自己比較。影片只在這台電腦上處理，不會上傳。</p>
+    </header>
+
+    <main>
+      <section class="controls" aria-label="設定">
+        <fieldset id="view">
+          <legend>拍攝方向</legend>
+          <label><input type="radio" name="view" value="side" checked /> 側面</label>
+          <label><input type="radio" name="view" value="front" /> 正面</label>
+        </fieldset>
+        <div class="buttons">
+          <label class="button primary" id="pick"><input type="file" id="file" accept="video/*" />選擇影片</label>
+          <button type="button" id="camera">開啟攝影機</button>
+          <button type="button" id="stop" hidden>停止並看結果</button>
+        </div>
+        <p id="view-help"></p>
+        <div class="criteria">
+          <label><input type="checkbox" id="check-depth" checked /> 校正時檢查深度</label>
+          <details>
+            <summary>校正標準與依據</summary>
+            <p>前 3 下要通過以下檢查，才會成為你的基準：</p>
+            <ul>
+              <li>髖部降到膝蓋高度（大腿離水平不超過 15°）。</li>
+              <li>整個腳掌貼地。</li>
+              <li>膝蓋沒有往內超過腳踝（限正面）。</li>
+            </ul>
+            <p>依據 <a href="https://pubmed.ncbi.nlm.nih.gov/25506270/" target="_blank" rel="noreferrer">Myer 等人 2014 年的深蹲評估準則</a>；容許誤差由本專題訂定。目前蹲不到這個深度的人可以取消勾選，其他項目仍會檢查。</p>
+          </details>
+        </div>
+      </section>
+
+      <section class="work">
+        <div id="stage" class="stage">
+          <canvas id="canvas" role="img" aria-label="影片與偵測到的骨架"></canvas>
+          <p id="overlay" class="overlay" hidden></p>
+          <div id="empty" class="empty">
+            <p>拍攝方式</p>
+            <ol>
+              <li>鏡頭固定不動，頭到腳都要入鏡，畫面中只有一個人。</li>
+              <li>站好後先做 3 下標準深蹲，蹲到大腿接近水平。</li>
+              <li>接著照平常的方式做，每下之間站直約 1 秒。</li>
+            </ol>
+          </div>
+        </div>
+        <div class="live" aria-live="polite" id="live">
+          <p id="phase" class="phase">尚未開始</p>
+          <p id="headline" class="headline">選擇影片或開啟攝影機</p>
+          <p id="detail" class="detail"></p>
+          <progress id="progress" max="1" value="0" hidden></progress>
+          <ul id="notices" class="notices"></ul>
+        </div>
+        <section id="curves-box" class="curves-box" hidden aria-label="動作曲線">
+          <div class="curves-head">
+            <p id="curves-key"><span class="dot"></span>每一下的最低點 <span class="band"></span>最低點的平常範圍</p>
+            <button type="button" id="show-all" hidden>看整段</button>
+          </div>
+          <div id="curves"></div>
+        </section>
+      </section>
+
+      <section id="results" hidden>
+        <div class="results-head">
+          <h2>每一下的結果</h2>
+          <button type="button" id="download">下載結果（CSV）</button>
+        </div>
+        <p id="summary"></p>
+        <p class="hint">按次數可以在上方曲線放大那一下。角度是最低點的數值，膝關節伸直為 180°。</p>
+        <div class="chart-head">
+          <h3>深度佔平常的比例</h3>
+          <label>低於 <output id="limit-value"></output> 就提示
+            <input type="range" id="limit" min="50" max="95" step="1" />
+          </label>
+        </div>
+        <div class="chart"><canvas id="chart" role="img" aria-label="每一下的深度佔平常的比例，數值見下方表格"></canvas></div>
+        <div class="scroll">
+          <table>
+            <thead id="head"></thead>
+            <tbody id="rows"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>判斷模型只用 5 個人的資料訓練，結果僅供練習參考，不能取代教練或醫療專業。</p>
+      <p>訓練資料：<a href="https://zenodo.org/records/23018128" target="_blank" rel="noreferrer">REHAB26-ViewAngles</a>（<a href="https://arxiv.org/abs/2609.35726" target="_blank" rel="noreferrer">論文</a>），採 <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hant" target="_blank" rel="noreferrer">CC BY-NC 4.0</a> 授權，本網站僅供非商業的學術用途。姿態估計使用 MediaPipe。</p>
+    </footer>
+    <video id="video" playsinline muted hidden></video>
+  </body>
+</html>
