@@ -3,12 +3,12 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <!-- Nothing may leave this computer; MediaPipe would otherwise send usage statistics. -->
-    <meta http-equiv="Content-Security-Policy" content="connect-src 'self' blob: data:" />
+    <!-- Only skeletons that someone chose to collect may leave; MediaPipe would otherwise send usage statistics. -->
+    <meta http-equiv="Content-Security-Policy" content="connect-src 'self' blob: data: https://firestore.googleapis.com" />
     <link rel="icon" href="data:," />
     <title>深蹲動作分析</title>
-    <script type="module" crossorigin src="./assets/index-Bxt3gRWJ.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-O7pJogCl.css">
+    <script type="module" crossorigin src="./assets/index-DsrZEHbV.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Bq-j73oq.css">
   </head>
   <body>
     <header>
@@ -42,6 +42,14 @@
             <p>依據 <a href="https://pubmed.ncbi.nlm.nih.gov/25506270/" target="_blank" rel="noreferrer">Myer 等人 2014 年的深蹲評估準則</a>；容許誤差由本專題訂定。目前蹲不到這個深度的人可以取消勾選，其他項目仍會檢查。</p>
           </details>
         </div>
+        <fieldset id="collect" class="collect" hidden>
+          <legend>收集訓練資料</legend>
+          <label>受試者代號 <input type="text" id="collect-person" placeholder="P01" autocomplete="off" autocapitalize="characters" size="6" /></label>
+          <label>收集密碼 <input type="text" id="collect-code" autocomplete="off" autocapitalize="none" spellcheck="false" size="14" /></label>
+          <label><input type="checkbox" id="collect-consent" /> 受試者已同意上傳骨架座標，供專題研究使用</label>
+          <p id="collect-status" role="status"></p>
+          <button type="button" id="collect-send" hidden>立即上傳</button>
+        </fieldset>
       </section>
 
       <section class="work">
