@@ -1,5 +1,5 @@
 {
-  "created": "2026-12-24",
+  "created": "2026-12-25",
   "shares": [
     "hip_drop",
     "knee_gap_bottom",
@@ -296,6 +296,7 @@
     }
   },
   "maxThighHeight": 0.26,
+  "clearHeelShare": 1.5,
   "maxKneePastAnkle": 0.106,
   "minFrontRatio": 0.51,
   "maxSideRatio": 0.31,

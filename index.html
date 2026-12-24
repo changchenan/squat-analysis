@@ -7,8 +7,8 @@
     <meta http-equiv="Content-Security-Policy" content="connect-src 'self' blob: data: https://firestore.googleapis.com" />
     <link rel="icon" href="data:," />
     <title>深蹲動作分析</title>
-    <script type="module" crossorigin src="./assets/index-eQBGKziU.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CgxABtN0.css">
+    <script type="module" crossorigin src="./assets/index-CiCGDiMJ.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DFVTT1EK.css">
   </head>
   <body>
     <header>
@@ -88,10 +88,20 @@
 
       <section id="results" hidden>
         <div class="results-head">
-          <h2>每一下的結果</h2>
+          <h2 id="results-title">每一下的結果</h2>
           <button type="button" id="download">下載結果（CSV）</button>
         </div>
         <p id="summary"></p>
+        <div id="basic" class="basic" hidden>
+          <p id="basic-why"></p>
+          <div id="own-depth" class="own-depth" hidden>
+            <p>你有幾下腳跟踩穩，只是深度不到標準。可以用那幾下當你的基準。</p>
+            <button type="button" id="use-own-depth" class="primary">看完整報告</button>
+          </div>
+          <h3>練習建議</h3>
+          <ul id="advice"></ul>
+          <p>如果蹲的時候會痛，請先停止，並詢問醫療專業。</p>
+        </div>
         <p class="hint">按次數可以在上方曲線放大那一下。角度是最低點的數值，膝關節伸直為 180°。</p>
         <div class="chart-head">
           <h3>深度佔平常的比例</h3>
