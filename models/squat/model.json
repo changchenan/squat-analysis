@@ -307,6 +307,8 @@
   "standingWindow": 300,
   "padBefore": 15,
   "padAfter": 30,
+  "minHipDrop": 0.06,
+  "minOwnShare": 0.2,
   "maxAnkleShift": 0.16,
   "maxRepFrames": 240
 }
