@@ -7,7 +7,7 @@
     <meta http-equiv="Content-Security-Policy" content="connect-src 'self' blob: data: https://firestore.googleapis.com" />
     <link rel="icon" href="data:," />
     <title>深蹲動作分析</title>
-    <script type="module" crossorigin src="./assets/index-DsrZEHbV.js"></script>
+    <script type="module" crossorigin src="./assets/index-BNyYQTtK.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-Bq-j73oq.css">
   </head>
   <body>
@@ -18,17 +18,12 @@
 
     <main>
       <section class="controls" aria-label="設定">
-        <fieldset id="view">
-          <legend>拍攝方向</legend>
-          <label><input type="radio" name="view" value="side" checked /> 側面</label>
-          <label><input type="radio" name="view" value="front" /> 正面</label>
-        </fieldset>
         <div class="buttons">
           <label class="button primary" id="pick"><input type="file" id="file" accept="video/*" />選擇影片</label>
           <button type="button" id="camera">開啟攝影機</button>
           <button type="button" id="stop" hidden>停止並看結果</button>
         </div>
-        <p id="view-help"></p>
+        <p id="view-help">正面、斜側面（約 45°）或側面拍都可以，會自動分辨方向。建議從斜側面拍，膝內夾和腳跟離地都看得到。</p>
         <div class="criteria">
           <label><input type="checkbox" id="check-depth" checked /> 校正時檢查深度</label>
           <details>

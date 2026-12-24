@@ -35,48 +35,48 @@
       ],
       "normalRange": {
         "hip_drop": [
-          0.7429488210584994,
-          1.1351167342236463
+          0.7429742186867695,
+          1.179632237379603
         ],
         "knee_gap_bottom": [
-          0.8972431616498378,
-          1.120681392315237
+          0.9071697601346392,
+          1.1281218996257858
         ],
         "knee_angle": [
-          -4.430827007886819,
-          8.374223370885403
+          -5.945570109740477,
+          11.772945173018156
         ],
         "hip_angle": [
-          -4.13712052583702,
-          10.233778098466274
+          -5.985807176719743,
+          12.405891721876111
         ],
         "trunk_lean": [
-          -3.58576835471058,
-          3.7118416090767474
+          -6.235236805734039,
+          4.093438786103973
         ],
         "shank_lean": [
-          -1.994879033558616,
-          2.3688723120490014
+          -2.541467029076506,
+          3.160605143182307
         ]
       },
       "errors": {
         "shallow": {
-          "cut": 0.4798611111111112,
+          "cut": 0.5159580216824798,
           "viewBound": false,
           "trial": false
         },
         "knees_in": {
-          "cut": 0.7312896825396826,
+          "cut": 0.48853815341721696,
           "viewBound": true,
           "trial": false
         },
         "heels_up": {
-          "cut": 0.5324597162097162,
+          "cut": 0.574535657094595,
           "viewBound": false,
           "trial": false
         },
         "torso_side": {
-          "cut": 0.37018849206349214,
+          "cut": 0.43848229561832497,
           "viewBound": true,
           "trial": true
         }
@@ -84,27 +84,122 @@
       "watched": {
         "hip_drop": {
           "sign": -1,
-          "limit": 0.7231572291669878,
+          "limit": 0.7136370049382746,
           "viewBound": false
         },
         "knee_gap_bottom": {
           "sign": -1,
-          "limit": 0.8694120208130336,
+          "limit": 0.8915806442399349,
           "viewBound": true
         },
         "heel_rise": {
           "sign": 1,
-          "limit": 0.027719482913071018,
+          "limit": 0.02816371739616145,
           "viewBound": false
         },
         "trunk_lean": {
           "sign": 1,
-          "limit": 5.396194846421655,
+          "limit": 5.139669519791637,
           "viewBound": true
         }
       },
-      "maxHeelRise": 0.038267005449457145,
+      "maxHeelRise": 0.0402,
+      "nearFoot": false,
       "allViews": true,
+      "setting": {
+        "leaf": 5,
+        "trees": 60
+      }
+    },
+    "diagonal": {
+      "features": [
+        "hip_drop",
+        "knee_gap_bottom",
+        "knee_gap_min",
+        "descent_s",
+        "ascent_s",
+        "thigh_height",
+        "knee_gap_change",
+        "heel_rise",
+        "knee_angle",
+        "hip_angle",
+        "trunk_lean",
+        "shank_lean",
+        "raw_heel_rise"
+      ],
+      "normalRange": {
+        "hip_drop": [
+          0.7933414107584428,
+          1.1744343389811915
+        ],
+        "knee_gap_bottom": [
+          0.9035902501924342,
+          1.1046187389120463
+        ],
+        "knee_angle": [
+          -7.74434471958499,
+          12.24517843196908
+        ],
+        "hip_angle": [
+          -6.9060989038939065,
+          16.009531148555602
+        ],
+        "trunk_lean": [
+          -9.08184025983446,
+          4.57762686667817
+        ],
+        "shank_lean": [
+          -4.458571713767826,
+          3.774961772576189
+        ]
+      },
+      "errors": {
+        "shallow": {
+          "cut": 0.44283781033781033,
+          "viewBound": false,
+          "trial": false
+        },
+        "knees_in": {
+          "cut": 0.35583333333333333,
+          "viewBound": true,
+          "trial": false
+        },
+        "heels_up": {
+          "cut": 0.43910052910052916,
+          "viewBound": false,
+          "trial": false
+        },
+        "knees_forward": {
+          "cut": 0.39645833333333336,
+          "viewBound": true,
+          "trial": true
+        }
+      },
+      "watched": {
+        "hip_drop": {
+          "sign": -1,
+          "limit": 0.7784679993194545,
+          "viewBound": false
+        },
+        "knee_gap_bottom": {
+          "sign": -1,
+          "limit": 0.8850249213780716,
+          "viewBound": true
+        },
+        "heel_rise": {
+          "sign": 1,
+          "limit": 0.023301850854133565,
+          "viewBound": false
+        },
+        "shank_lean": {
+          "sign": 1,
+          "limit": 4.159916697139468,
+          "viewBound": true
+        }
+      },
+      "maxHeelRise": 0.0338,
+      "nearFoot": true,
+      "allViews": false,
       "setting": {
         "leaf": 2,
         "trees": 60
@@ -128,19 +223,19 @@
       ],
       "normalRange": {
         "hip_drop": [
-          0.781582011351475,
-          1.2635795077426948
+          0.8040476484998104,
+          1.159866258595657
         ],
         "knee_gap_bottom": [
-          0.5723199602387,
-          2.657447726218482
+          0.6180131456039318,
+          2.3033861598123844
         ],
         "knee_angle": [
-          -10.492640834644419,
-          12.37340290987754
+          -7.727721127421518,
+          11.666050083997504
         ],
         "hip_angle": [
-          -5.211348704514052,
+          -6.458576088687352,
           15.845213709415304
         ],
         "trunk_lean": [
@@ -148,23 +243,23 @@
           4.29301269676413
         ],
         "shank_lean": [
-          -4.197872480260781,
+          -4.456853536063317,
           5.4977565401203705
         ]
       },
       "errors": {
         "shallow": {
-          "cut": 0.1589583333333333,
+          "cut": 0.3247872172849038,
           "viewBound": false,
           "trial": false
         },
         "heels_up": {
-          "cut": 0.5232777176527177,
+          "cut": 0.524660818770726,
           "viewBound": false,
           "trial": false
         },
         "knees_forward": {
-          "cut": 0.28914682539682535,
+          "cut": 0.4309650570887656,
           "viewBound": true,
           "trial": true
         }
@@ -172,35 +267,39 @@
       "watched": {
         "hip_drop": {
           "sign": -1,
-          "limit": 0.6130215716051399,
+          "limit": 0.6739499533292618,
           "viewBound": false
         },
         "heel_rise": {
           "sign": 1,
-          "limit": 0.02469191100915863,
+          "limit": 0.02110975757097557,
           "viewBound": false
         },
         "trunk_lean": {
           "sign": 1,
-          "limit": 5.237337420692771,
+          "limit": 5.830144324471441,
           "viewBound": true
         },
         "shank_lean": {
           "sign": 1,
-          "limit": 6.028851332466856,
+          "limit": 5.729830331319818,
           "viewBound": true
         }
       },
-      "maxHeelRise": 0.057436231212878094,
+      "maxHeelRise": 0.0238,
+      "nearFoot": true,
       "allViews": true,
       "setting": {
-        "leaf": 2,
+        "leaf": 5,
         "trees": 60
       }
     }
   },
   "maxThighHeight": 0.26,
   "maxKneePastAnkle": 0.106,
+  "minFrontRatio": 0.51,
+  "maxSideRatio": 0.31,
+  "minKneeRatio": 0.55,
   "fps": 30,
   "smoothing": 5,
   "startDepth": 0.06,
