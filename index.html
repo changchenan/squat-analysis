@@ -7,8 +7,8 @@
     <meta http-equiv="Content-Security-Policy" content="connect-src 'self' blob: data:" />
     <link rel="icon" href="data:," />
     <title>深蹲動作分析</title>
-    <script type="module" crossorigin src="./assets/index-BDdVJBGH.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-ss46ynCY.css">
+    <script type="module" crossorigin src="./assets/index-Bxt3gRWJ.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-O7pJogCl.css">
   </head>
   <body>
     <header>
@@ -47,8 +47,17 @@
       <section class="work">
         <div id="stage" class="stage">
           <canvas id="canvas" role="img" aria-label="影片與偵測到的骨架"></canvas>
-          <button type="button" id="shutter" class="shutter" aria-label="開始錄影" hidden></button>
-          <p id="overlay" class="overlay" hidden></p>
+          <div class="dock">
+            <div id="camera-bar" class="camera-bar" hidden>
+              <button type="button" id="shutter" class="shutter" aria-label="開始錄影"></button>
+              <button type="button" id="flip" class="flip" aria-label="切換前後鏡頭" title="切換前後鏡頭" hidden>
+                <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 11a8 8 0 0 0-14.3-4L4 9M4 4v5h5M4 13a8 8 0 0 0 14.3 4L20 15M20 20v-5h-5" />
+                </svg>
+              </button>
+            </div>
+            <p id="overlay" class="overlay" hidden></p>
+          </div>
           <div id="empty" class="empty">
             <p>拍攝方式</p>
             <ol>
